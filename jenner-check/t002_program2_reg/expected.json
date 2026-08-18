@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T13:00:00Z",
+  "_captured_run_id": "r_153f6016aec445c7a6b9a26376b12a25",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote practice1 (7 rows, 2 columns).",
+    "NOTE: PROC PRINT completed: 7 observations printed, 2 variables",
+    "NOTE: PROC SGSCATTER output written to: ./ods_output/sgscatter.svg",
+    "NOTE: PROC REG: processed 1 job(s) in batch"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,43 @@
+/* PROC IMPORT/INFILE against an external CSV path is replaced with the same
+   data supplied inline via DATALINES, since bundle runs only transmit SAS
+   source text (no data files) -- see the runner README. Columns/informats/
+   formats and the _ERROR_ check are otherwise unmodified. */
+data work.crime;
+	informat State $20. ;
+	informat Murder best32. ;
+	informat Assault best32. ;
+	informat UrbanPop best32. ;
+	informat Rape best32. ;
+	format State $20. ;
+	format Murder best12. ;
+	format Assault best12. ;
+	format UrbanPop best12. ;
+	format Rape best12. ;
+	input
+	State  $
+		Murder
+		Assault
+		UrbanPop
+		Rape
+;
+if _ERROR_ then call symputx('_EFIERR_',1);  /* set ERROR detection macro variable */
+datalines;
+Alabama 13.2 236 58 21.2
+Alaska 10.0 263 48 44.5
+Arizona 8.1 294 80 31.0
+Arkansas 8.8 190 50 19.5
+California 9.0 276 91 40.6
+Colorado 7.9 204 78 38.7
+Connecticut 3.3 110 77 11.1
+Delaware 5.9 238 72 15.8
+Florida 15.4 335 80 31.9
+Georgia 17.4 211 60 25.8
+;
+run;
+
+proc print data=work.crime;
+run;
+
+proc means data=work.crime mean min max maxdec=2;
+	var Murder Assault UrbanPop Rape;
+run;

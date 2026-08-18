@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T13:05:00Z",
+  "_captured_run_id": "r_e1f52a46968d426981c1c41e44cf1e2b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote myclass (19 rows, 5 columns).",
+    "NOTE: PROC PRINT completed: 19 observations printed, 5 variables",
+    "NOTE: Wrote work.shoes (10 rows, 5 columns).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

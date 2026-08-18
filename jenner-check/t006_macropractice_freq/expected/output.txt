@@ -1,0 +1,43 @@
+                                                   The FREQ Procedure
+
+                                       Cumulative    Cumulative
+Abundance    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+Common               4     80.00            4        80.00
+Rare                 1     20.00            5       100.00
+
+                                                 Cumulative    Cumulative
+Conservation_Status    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------------
+None                           4     80.00            4        80.00
+Species_of_Concern             1     20.00            5       100.00
+
+  Obs  Species_ID  Category       Scientific_Name           Common_Names
+-----  ----------  --------  --------------------  ---------------------
+    1  YOSE-0001   Mammal    Ursus_americanus      American_Black_Bear
+    2  YOSE-0002   Mammal    Odocoileus_hemionus   Mule_Deer
+    3  YOSE-0003   Mammal    Puma_concolor         Mountain_Lion
+    4  YOSE-0004   Mammal    Canis_latrans         Coyote
+    6  YOSE-0006   Mammal    Marmota_flaviventris  Yellow-bellied_Marmot
+
+                                                   The FREQ Procedure
+
+                                       Cumulative    Cumulative
+Abundance    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+Common               4     80.00            4        80.00
+Rare                 1     20.00            5       100.00
+
+                                                 Cumulative    Cumulative
+Conservation_Status    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------------
+None                           4     80.00            4        80.00
+Species_of_Concern             1     20.00            5       100.00
+
+  Obs  Species_ID  Category       Scientific_Name           Common_Names
+-----  ----------  --------  --------------------  ---------------------
+    1  YOSE-0001   Mammal    Ursus_americanus      American_Black_Bear
+    2  YOSE-0002   Mammal    Odocoileus_hemionus   Mule_Deer
+    3  YOSE-0003   Mammal    Puma_concolor         Mountain_Lion
+    4  YOSE-0004   Mammal    Canis_latrans         Coyote
+    6  YOSE-0006   Mammal    Marmota_flaviventris  Yellow-bellied_Marmot

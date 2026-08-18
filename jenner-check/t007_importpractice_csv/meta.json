@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_importpractice_csv",
+  "source_file": "importpractice.sas",
+  "source_blob_sha": "75f1ab14c3361fd612219c712b1badba95fd095f",
+  "source_commit": "8932e54ba5c3c14cf77f5f9bb4f21489d6d74c87",
+  "notes": "Original reads /home/u63663995/US_violent_crime.csv via PROC IMPORT and a manual INFILE step (public state-level 1973 US arrest-rate aggregate data, no individual records). Since bundle runs transmit only SAS source text (no data files), the manual INFILE/INPUT step is kept with its informats/formats/_ERROR_ macro check unmodified, fed via inline DATALINES with the same 5-column schema; PROC IMPORT (which has no non-file-based equivalent) is dropped and PROC PRINT/PROC MEANS added to exercise the loaded data."
+}

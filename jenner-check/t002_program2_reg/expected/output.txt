@@ -1,0 +1,81 @@
+
+  Obs   x   y
+-----  --  --
+    1   4   8
+    2   5  12
+    3   6  16
+    4   2   0
+    5   7  20
+    6   1  -4
+    7  19  23
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                                 Dependent Variable: y                                                  
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1       389.23162    389.23162      9.00    0.0301
+Error                   5       216.19695     43.23939                    
+Corrected Total         6       605.42857                                 
+
+Root MSE           6.57567    R-Square            0.6429
+Dependent Mean      10.71429    Adj R-Sq            0.5715
+Coeff Var         61.37289
+
+                                              Parameter Estimates                                              
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits  95% Confidence Limits
+---------  --------  --------  --------------  --------  --------  ---------------------  ---------------------
+Intercept         1   2.26525         3.75597      0.60    0.5727               -7.38977               11.92027
+x                 1   1.34416         0.44801      3.00    0.0301                0.19252                2.49581
+
+
+  Obs    x  y
+-----  ---  -
+    1  8.6  .
+
+  Obs    x   y
+-----  ---  --
+    1    4   8
+    2    5  12
+    3    6  16
+    4    2   0
+    5    7  20
+    6    1  -4
+    7   19  23
+    8  8.6   .
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                                 Dependent Variable: y                                                  
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1       389.23162    389.23162      9.00    0.0301
+Error                   5       216.19695     43.23939                    
+Corrected Total         6       605.42857                                 
+
+Root MSE           6.57567    R-Square            0.6429
+Dependent Mean      10.71429    Adj R-Sq            0.5715
+Coeff Var         61.37289
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   2.26525         3.75597      0.60    0.5727
+x                 1   1.34416         0.44801      3.00    0.0301
+
+                     Output Statistics                      
+
+     Obs  Dep Var y  Predicted  Residual       LCL       UCL
+--------  ---------  ---------  --------  --------  --------
+       1     8.0000     7.6419    0.3581  -10.6192   25.9030
+       2    12.0000     8.9861    3.0139   -9.1449   27.1170
+       3    16.0000    10.3302    5.6698   -7.7431   28.4036
+       4     0.0000     4.9536   -4.9536  -13.7787   23.6859
+       5    20.0000    11.6744    8.3256   -6.4147   29.7635
+       6    -4.0000     3.6094   -7.6094  -15.4587   22.6775
+       7    23.0000    27.8044   -4.8044    4.5463   51.0624
+       8               13.8251             -4.4408   32.0909

@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_macropractice_freq",
+  "source_file": "MacroPractice.sas",
+  "source_blob_sha": "1c6d5e93e982f2986781bb1affdc8f3ec8112611",
+  "source_commit": "8932e54ba5c3c14cf77f5f9bb4f21489d6d74c87",
+  "notes": "pg1.np_species substituted with an 8-row inline sample matching the National Park Service species-list schema (public teaching dataset shape; no individual/PII data), since pg1 is a libname pointing at a local course-data path. Macro variable logic (%let ParkCode/SpeciesCat driving WHERE clauses) and both PROC FREQ / PROC PRINT pairs are unmodified and verified to produce identical results to the literal-value versions, exactly as the script intends to demonstrate."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_program1_print",
+  "source_file": "Program 1.sas",
+  "source_blob_sha": "04abd327de4cbcd901002476fdb3b01c616751aa",
+  "source_commit": "8932e54ba5c3c14cf77f5f9bb4f21489d6d74c87",
+  "notes": "Self-contained: inline DATALINES softball stats, DDMMYY date informat/format, PROC PRINT. No edits needed to run."
+}

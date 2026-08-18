@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_cars_sql",
+  "source_file": "list_of_cars2.sas",
+  "source_blob_sha": "a8222abbe9786c69b928728054c87e94c822ea11",
+  "source_commit": "8932e54ba5c3c14cf77f5f9bb4f21489d6d74c87",
+  "notes": "Self-contained: sashelp.cars, DATA step derived Made_in flag, PROC SQL SELECT with WHERE filter. No edits needed to run."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_shoeprogram_means",
+  "source_file": "shoeprogrampractice.sas",
+  "source_blob_sha": "851370b87866b1b11d5e0fece98505f1b2854e9b",
+  "source_commit": "8932e54ba5c3c14cf77f5f9bb4f21489d6d74c87",
+  "notes": "sashelp.class portion unmodified. sashelp.shoes is not present in Jenner's sashelp library (confirmed via PROC CONTENTS probe: 'Dataset not found'), so the shoes table is substituted with a 10-row inline sample matching its real schema (Region/Product/Sales/Returns); NetSales derivation and PROC MEANS by region logic are otherwise identical to the source."
+}
