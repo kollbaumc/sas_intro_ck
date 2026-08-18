@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_saspractice_format",
+  "source_file": "SasPractice.sas_",
+  "source_blob_sha": "a89b09906131e0233599fa5a72cda575dc012b55",
+  "source_commit": "8932e54ba5c3c14cf77f5f9bb4f21489d6d74c87",
+  "notes": "Source file mixes several independent practice snippets; two of them are not valid SAS as written (a data step writing to a libref assigned only afterward, and an IF/THEN DO block missing semicolons/END) so those two are excluded. The remaining self-contained portions (Dollar/date informats + CEIL/MONTH/DAY/YEAR functions, CATX concatenation, PROC CONTENTS, PROC SORT + PROC PRINT BY/SUM, PROC FORMAT, PROC MEANS) are unmodified and run as one script."
+}

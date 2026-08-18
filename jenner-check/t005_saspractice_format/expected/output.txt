@@ -1,0 +1,200 @@
+
+  Obs  Price  Region        Date  Rounded_Price  Month  Day  year
+-----  -----  ------  ----------  -------------  -----  ---  ----
+    1  54.12  Sw      10/07/2023             55     10    7  2023
+    2  32.14  Mw      12/12/2023             33     12   12  2023
+    3  56.19  Nw      11/22/2023             57     11   22  2023
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: sashelp.cars
+Observations:  100
+Variables:     15
+Label:         Automobile specifications
+
+Variables (in alphabetical order):
+
+  #  Variable     Type    Len  Format  Label
+---  -----------  ----  -----  ------  -----------------------------------
+  1  CYLINDERS     Num      8          Number of cylinders
+  2  DRIVETRAIN   Char      8          Drive train type
+  3  ENGINESIZE    Num      8          Engine size (liters)
+  4  HORSEPOWER    Num      8          Maximum horsepower
+  5  INVOICE       Num      8          Invoice price
+  6  LENGTH        Num      8          Length in inches
+  7  MAKE         Char      9          Manufacturer
+  8  MODEL        Char     11          Model name
+  9  MPG_CITY      Num      8          City miles per gallon
+ 10  MPG_HIGHWAY   Num      8          Highway miles per gallon
+ 11  MSRP          Num      8          Manufacturer suggested retail price
+ 12  ORIGIN       Char      8          Region of origin
+ 13  TYPE         Char      8          Vehicle type
+ 14  WEIGHT        Num      8          Weight in pounds
+ 15  WHEELBASE     Num      8          Wheelbase in inches
+
+-------------------------------------------------------------------------------
+
+                                               Cars total invoice by type
+
+  Obs    TYPE  INVOICE           MAKE        MODEL
+type=Hybrid
+
+  Obs    TYPE  INVOICE           MAKE        MODEL  
+    1  Hybrid    22009  Toyota         R174 Hybrid
+    2  Hybrid    18773  Honda          V211 Hybrid
+    3  Hybrid    17323  Lexus          G137 Hybrid
+               =======                              
+ type  Hybrid    58105                              
+
+type=SUV
+
+  Obs    TYPE  INVOICE           MAKE        MODEL  
+    1  SUV       32841  Hyundai        C481 SUV
+    2  SUV       31657  BMW            G999 SUV
+    3  SUV       39327  BMW            V913 SUV
+    4  SUV       32931  Buick          E950 SUV
+    5  SUV       24997  Buick          R136 SUV
+    6  SUV       26223  Cadillac       G259 SUV
+    7  SUV       26215  Cadillac       M987 SUV
+    8  SUV       33954  Cadillac       V173 SUV
+    9  SUV       27441  Chevrolet      E210 SUV
+   10  SUV       35822  Chevrolet      R296 SUV
+   11  SUV       35252  Chevrolet      T124 SUV
+   12  SUV       28674  Chrysler       C161 SUV
+   13  SUV       37158  Chrysler       M247 SUV
+   14  SUV       27517  Chrysler       V333 SUV
+   15  SUV       38146  Dodge          E370 SUV
+   16  SUV       36440  Dodge          K198 SUV
+   17  SUV       28738  Dodge          T284 SUV
+   18  SUV       39503  Ford           C321 SUV
+   19  SUV       31542  Ford           M407 SUV
+   20  SUV       29983  Ford           S235 SUV
+   21  SUV       40875  Honda          A272 SUV
+   22  SUV       31072  Honda          K358 SUV
+   23  SUV       39324  Honda          T444 SUV
+   24  SUV       29295  Acura          S925 SUV
+   25  SUV       35772  Volkswagen     K888 SUV
+   26  SUV       32333  Hyundai        G309 SUV
+   27  SUV       24489  Hyundai        S395 SUV
+   28  SUV       34141  Jaguar         A432 SUV
+   29  SUV       37086  Acura          G839 SUV
+   30  SUV       25693  Jaguar         R346 SUV
+   31  SUV       26904  Jeep           G469 SUV
+   32  SUV       35194  Jeep           S555 SUV
+   33  SUV       34628  Jeep           V383 SUV
+   34  SUV       28529  Kia            A592 SUV
+   35  SUV       28125  Kia            E420 SUV
+   36  SUV       36518  Kia            R506 SUV
+   37  SUV       40171  Audi           A962 SUV
+   38  SUV       36409  Lexus          G629 SUV
+   39  SUV       37858  Lexus          M457 SUV
+   40  SUV       28186  Lexus          V543 SUV
+   41  SUV       37737  Mazda          E580 SUV
+   42  SUV       30962  Mazda          R666 SUV
+   43  SUV       29418  Mazda          T494 SUV
+   44  SUV       40194  Mercedes-Benz  C531 SUV
+   45  SUV       32246  Mercedes-Benz  M617 SUV
+   46  SUV       38654  Mercedes-Benz  V703 SUV
+   47  SUV       32247  Nissan         E740 SUV
+   48  SUV       31741  Nissan         K568 SUV
+   49  SUV       40005  Nissan         T654 SUV
+   50  SUV       33533  Saab           C691 SUV
+   51  SUV       25511  Saab           M777 SUV
+   52  SUV       25177  Saab           S605 SUV
+   53  SUV       34845  Subaru         A642 SUV
+   54  SUV       26373  Subaru         K728 SUV
+   55  SUV       34572  Subaru         T814 SUV
+   56  SUV       27982  Toyota         C851 SUV
+   57  SUV       31658  Audi           R876 SUV
+   58  SUV       35883  Toyota         S765 SUV
+   59  SUV       29228  Volkswagen     A802 SUV
+   60  SUV       25700  Jaguar         K518 SUV
+               =======                              
+ type     SUV  1950629                              
+
+type=Sedan
+
+  Obs    TYPE  INVOICE           MAKE        MODEL  
+    1  Sedan     20138  Audi           G801 4dr
+    2  Sedan     19219  Volkswagen     V555 4dr
+    3  Sedan     23692  Buick          V445 4dr
+    4  Sedan     28737  Buick          V875 4dr
+    5  Sedan     25137  Buick          V915 4dr
+    6  Sedan     26335  Cadillac       A224 4dr
+    7  Sedan     19753  Cadillac       A654 4dr
+    8  Sedan     23404  Cadillac       E482 4dr
+    9  Sedan     21923  Cadillac       E912 4dr
+   10  Sedan     18243  Cadillac       E952 4dr
+   11  Sedan     22462  Acura          R248 4dr
+   12  Sedan     19318  Cadillac       K310 4dr
+   13  Sedan     24367  Cadillac       K740 4dr
+   14  Sedan     27398  Acura          R678 4dr
+   15  Sedan     21744  Cadillac       R138 4dr
+   16  Sedan     26681  Cadillac       R568 4dr
+   17  Sedan     23973  Cadillac       T396 4dr
+   18  Sedan     29079  Cadillac       T826 4dr
+   19  Sedan     25439  Cadillac       T866 4dr
+   20  Sedan     23878  Acura          R718 4dr
+   21  Sedan     22409  Chevrolet      C433 4dr
+   22  Sedan     20992  Chevrolet      C863 4dr
+   23  Sedan     17472  Chevrolet      C903 4dr
+   24  Sedan     18993  Acura          E162 4dr
+   25  Sedan     19555  Chevrolet      G261 4dr
+   26  Sedan     24661  Chevrolet      G691 4dr
+   27  Sedan     27002  Chevrolet      M519 4dr
+   28  Sedan     20425  Chevrolet      M949 4dr
+   29  Sedan     22014  Chevrolet      M989 4dr
+   30  Sedan     19451  Acura          T506 4dr
+   31  Sedan     18938  Chevrolet      S347 4dr
+   32  Sedan     29417  Chevrolet      S777 4dr
+   33  Sedan     26180  Acura          T976 4dr
+   34  Sedan     26649  Chevrolet      V175 4dr
+   35  Sedan     19998  Chevrolet      V605 4dr
+   36  Sedan     22681  Chrysler       A384 4dr
+   37  Sedan     27674  Chrysler       A814 4dr
+               =======                              
+ type   Sedan   855431                              
+               =======                              
+               2864165                              
+
+                                               Cars total invoice by type
+
+
+  Obs     NAME     SEX       AGE  HEIGHT  WEIGHT
+-----  -------  ------  --------  ------  ------
+    1  Amir     Male        Teen    61.2      95
+    2  Bethany  Female      Teen    63.8     105
+    3  Carlos   Male    Pre-teen    58.5      88
+    4  Diana    Female  Pre-teen      53    62.5
+    5  Ethan    Male        Teen      68     130
+    6  Fiona    Female      Teen    60.5      92
+    7  George   Male        Teen    65.5     115
+    8  Hannah   Female  Pre-teen      57      78
+    9  Ivan     Male    Pre-teen    55.8      72
+   10  Julia    Female      Teen      64     108
+   11  Kevin    Male        Teen    70.5     145
+   12  Lily     Female      Teen      62    97.5
+   13  Marco    Male    Pre-teen    59.3      85
+   14  Nadia    Female      Teen    61.8      93
+   15  Oscar    Male        Teen    67.2     128
+   16  Priya    Female  Pre-teen    55.5      75
+   17  Quinn    Male        Teen      63     100
+   18  Rosa     Female  Pre-teen    52.5      58
+   19  Samuel   Male        Teen      66     120
+
+                                               Cars total invoice by type
+
+                                                  The MEANS Procedure
+
+                                        Analysis Variable : CRHITS Career hits
+
+                                     N
+                League Division    Obs         Mean       Median      Std Dev      Maximum      Minimum
+                ---------------------------------------------------------------------------------------
+                AE                  21      1252.29      1123.00       644.30      2464.00         0.00
+                AW                  12       797.33       636.50       581.88      2095.00       152.00
+                NE                  21       879.00       822.00       571.66      2088.00         0.00
+                NW                  17       973.18       770.00      1054.40      4256.00         0.00
+                ---------------------------------------------------------------------------------------

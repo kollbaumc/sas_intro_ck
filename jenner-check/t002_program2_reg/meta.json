@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_program2_reg",
+  "source_file": "Program 2.sas",
+  "source_blob_sha": "b4d77a5bec39947eb96a8a119a1fa6ca0b8b19d8",
+  "source_commit": "8932e54ba5c3c14cf77f5f9bb4f21489d6d74c87",
+  "notes": "Self-contained: inline DATALINES, PROC PRINT, PROC SGSCATTER, PROC REG with CLB/CLI options, appends a missing-value row and re-fits. No edits needed to run."
+}

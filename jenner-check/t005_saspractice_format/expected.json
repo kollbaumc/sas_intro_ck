@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T13:10:00Z",
+  "_captured_run_id": "r_1af0c57e6767456eaf52abb7ac8a7e1a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote cust_trans1 (3 rows, 7 columns).",
+    "NOTE: PROC CONTENTS completed: 100 observations, 15 variables",
+    "NOTE: FORMAT $gender defined (2 ranges).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,37 @@
+                                        List of American Made Cars Under $27,000
+
+Manufacturer  Model name  Invoice price
+------------  ----------  -------------
+Buick         C273 4dr            26017
+Buick         C703 4dr            19514
+Buick         E518 Wagon          21978
+Buick         G101 4dr            18027
+Buick         M359 4dr            19086
+Buick         M789 4dr            24074
+Buick         M829 4dr            25663
+Buick         R136 SUV            24997
+Buick         S187 4dr            22714
+Buick         T432 Wagon          22167
+Buick         V445 4dr            23692
+Buick         V915 4dr            25137
+Cadillac      A224 4dr            26335
+Cadillac      A654 4dr            19753
+Cadillac      C469 Wagon          19580
+Cadillac      E482 4dr            23404
+Cadillac      E912 4dr            21923
+Cadillac      E952 4dr            18243
+Cadillac      G259 SUV            26223
+Cadillac      K310 4dr            19318
+Cadillac      K740 4dr            24367
+Cadillac      M555 Wagon          20587
+Cadillac      M987 SUV            26215
+Cadillac      R138 4dr            21744
+Cadillac      R568 4dr            26681
+Cadillac      T396 4dr            23973
+Cadillac      T866 4dr            25439
+Chevrolet     C433 4dr            22409
+Chevrolet     C863 4dr            20992
+Chevrolet     C903 4dr            17472
+Chevrolet     G261 4dr            19555
+Chevrolet     G691 4dr            24661
+Chevrolet     K506 Wagon          22854
